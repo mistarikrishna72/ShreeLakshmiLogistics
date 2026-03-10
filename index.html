@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Lakshmi Logistics | Reliable Transport & Timely Delivery</title>
+    <meta name="description"
+        content="Reliable Transport | Timely Delivery | Trusted Logistics Partner based in Surat, Gujarat.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Pacifico&family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+    </style>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&display=swap');
+    </style>
+
+</head>
+
+<body class="selection-bg-accent overflow-x-hidden">
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="loader-truck">
+                    <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+                    <path d="M15 18H9"></path>
+                    <path d="M19 18h2a1 1 0 0 0 1-1v-5l-4-4h-3v10h3Z"></path>
+                    <circle cx="7" cy="18" r="2"></circle>
+                    <circle cx="17" cy="18" r="2"></circle>
+                </svg>
+                <div class="loader-road"></div>
+            </div>
+            <h1 class="loader-title" style="font-family: Josefin Sans, sans-serif">Shree Lakshmi Logistics</h1>
+            <!-- <p class="loader-subtitle">Moving Businesses Forward</p> -->
+            <div class="loader-bar-container">
+                <div id="loader-bar" class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <nav id="navbar" class="border-b">
+        <div class="container">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <div class="logo-box">
+                        <img src="assets/logo.png" alt="">
+                    </div>
+                    <a href="#home" class="logo-text" style="font-family: Josefin Sans, sans-serif">
+                        Shree Lakshmi Logistics
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md-flex items-center gap-8">
+                    <a href="#home" class="nav-link" data-section="home">Home</a>
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                    <a href="#services" class="nav-link" data-section="services">Services</a>
+                    <a href="#fleet" class="nav-link" data-section="fleet">Fleet</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Get a Quote</a>
+
+                    <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                        <i data-lucide="sun" class="sun-icon"></i>
+                        <i data-lucide="moon" class="moon-icon hidden"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="md-hidden flex items-center gap-4">
+                    <button id="theme-toggle-mobile" class="theme-btn">
+                        <i data-lucide="sun" class="sun-icon"></i>
+                        <i data-lucide="moon" class="moon-icon hidden"></i>
+                    </button>
+                    <button id="menu-toggle" class="menu-toggle-btn">
+                        <i data-lucide="menu" id="menu-icon"></i>
+                        <i data-lucide="x" id="close-icon" class="hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md-hidden border-t">
+            <div class="mobile-menu-container">
+                <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+                <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+                <a href="#services" class="mobile-nav-link" data-section="services">Services</a>
+                <a href="#fleet" class="mobile-nav-link" data-section="fleet">Fleet</a>
+                <a href="#contact" class="mobile-nav-link" data-section="contact">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-container">
+                <div id="hero-bg" class="hero-bg"></div>
+                <div class="hero-glow-1"></div>
+                <div class="hero-glow-2"></div>
+            </div>
+
+            <div class="container hero-content">
+                <div class="grid lg-grid-cols-2 gap-12 items-center">
+                    <div class="text-center lg-text-left fade-up">
+                        <span class="badge">
+                            Trusted Logistics Partner
+                        </span>
+                        <h1 class="hero-title">
+                            Reliable Transport <br>
+                            <span class="text-accent">Timely Delivery</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Shree Lakshmi Logistics provides world-class transportation and supply chain solutions
+                            tailored to your business needs.
+                        </p>
+                        <div class="hero-btns">
+                            <a href="#contact" class="btn btn-primary btn-with-icon group">
+                                Get a Quote <i data-lucide="arrow-right" class="icon-sm group-hover-translate"></i>
+                            </a>
+                            <a href="#services" class="btn btn-outline">
+                                Our Services
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-image-container fade-in">
+                        <div class="hero-image-wrapper">
+                            <video src="assets/hero.mp4" autoplay muted loop alt="Logistics Truck" class="hero-img"
+                                referrerPolicy="no-referrer"></video>
+                        </div>
+                        <div class="hero-accent-box-1"></div>
+                        <div class="hero-accent-box-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 about-section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md-text-4xl font-bold mb-4">About Us</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="grid md-grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6 fade-up">
+                        <h3 class="text-2xl font-bold text-accent">Excellence in Every Mile</h3>
+                        <p class="text-lg leading-relaxed text-secondary">
+                            With years of experience in the logistics industry, Shree Lakshmi Logistics has established
+                            itself as a premier transport provider in Gujarat. We specialize in providing end-to-end
+                            supply chain solutions that help businesses grow.
+                        </p>
+                        <p class="text-lg leading-relaxed text-secondary">
+                            Our commitment to safety, efficiency, and customer satisfaction is what sets us apart. We
+                            don't just move cargo; we move businesses forward.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6 pt-4">
+                            <div class="stat-card">
+                                <div class="stat-number">5+</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-number">500+</div>
+                                <div class="stat-label">Clients Served</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-grid fade-in">
+                        <div class="about-col-1">
+                            <img src="assets/about-2.png" alt="Truck" class="about-img-lg" referrerPolicy="no-referrer">
+                            <img src="assets/about-4.png" alt="Warehouse" class="about-img-sm"
+                                referrerPolicy="no-referrer">
+                        </div>
+                        <div class="about-col-2">
+                            <img src="assets/about-3.png" alt="Delivery" class="about-img-sm"
+                                referrerPolicy="no-referrer">
+                            <img src="assets/about-warehouse.png" alt="Logistics" class="about-img-lg"
+                                referrerPolicy="no-referrer">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-24">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md-text-4xl font-bold mb-4">Our Services</h2>
+                    <div class="section-divider"></div>
+                    <p class="mt-6 mx-auto text-secondary max-w-2xl">
+                        Comprehensive logistics solutions designed to optimize your supply chain and reduce costs.
+                    </p>
+                </div>
+
+                <div class="grid md-grid-cols-3 gap-8">
+                    <!-- Service Cards -->
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="truck" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Full Truck Load (FTL)</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Dedicated transport for large shipments across India with real-time tracking.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="clock" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Express Delivery</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Time-sensitive delivery solutions for your urgent business requirements.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="shield" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Safe Warehousing</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Secure storage facilities with inventory management and distribution services.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="map-pin" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Local Distribution</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Efficient last-mile delivery services within Surat and surrounding areas.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="chevron-right" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Supply Chain Consulting</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Expert advice to streamline your logistics operations and improve efficiency.
+                        </p>
+                    </div>
+                    <div class="service-card card">
+                        <div class="service-icon-box">
+                            <i data-lucide="arrow-right" class="text-accent icon-md"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-4">Customized Logistics</h3>
+                        <p class="text-secondary leading-relaxed">
+                            Tailor-made solutions for specialized cargo and unique business needs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fleet Section -->
+        <section id="fleet" class="py-24 fleet-section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md-text-4xl font-bold mb-4">Our Fleet</h2>
+                    <div class="section-divider"></div>
+                    <p class="mt-6 mx-auto text-secondary max-w-2xl">
+                        Modern, well-maintained vehicles equipped with GPS tracking to ensure safe and timely delivery.
+                    </p>
+                </div>
+
+                <div class="grid md-grid-cols-2 lg-grid-cols-4 gap-6">
+                    <div class="fleet-card group">
+                        <div class="fleet-img-container">
+                            <img src="assets/fleet-mini.png" alt="Mini Trucks" class="fleet-img"
+                                referrerPolicy="no-referrer">
+                        </div>
+                        <div class="fleet-info">
+                            <h3 class="text-lg font-bold mb-1">Mini Trucks</h3>
+                            <p class="text-accent font-medium text-sm">Capacity: 1-3 Tons</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card group">
+                        <div class="fleet-img-container">
+                            <img src="assets/fleet-medium.png" alt="Medium Trucks" class="fleet-img"
+                                referrerPolicy="no-referrer">
+                        </div>
+                        <div class="fleet-info">
+                            <h3 class="text-lg font-bold mb-1">Medium Trucks</h3>
+                            <p class="text-accent font-medium text-sm">Capacity: 5-10 Tons</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card group">
+                        <div class="fleet-img-container">
+                            <img src="assets/fleet-heavy.png" alt="Heavy Trailers" class="fleet-img"
+                                referrerPolicy="no-referrer">
+                        </div>
+                        <div class="fleet-info">
+                            <h3 class="text-lg font-bold mb-1">Heavy Trailers</h3>
+                            <p class="text-accent font-medium text-sm">Capacity: 20-40 Tons</p>
+                        </div>
+                    </div>
+                    <div class="fleet-card group">
+                        <div class="fleet-img-container">
+                            <img src="assets/fleet-container.png" alt="Container Trucks"
+                                class="fleet-img" referrerPolicy="no-referrer">
+                        </div>
+                        <div class="fleet-info">
+                            <h3 class="text-lg font-bold mb-1">Container Trucks</h3>
+                            <p class="text-accent font-medium text-sm">Capacity: Multi-size</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Quote Section -->
+        <section id="contact" class="py-24 contact-section">
+            <div class="container">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md-text-4xl font-bold mb-4">Get a Quote</h2>
+                    <div class="section-divider"></div>
+                    <p class="mt-6 mx-auto text-secondary max-w-2xl">
+                        Ready to move? Fill out the form below and our team will get back to you with the best rates.
+                    </p>
+                </div>
+
+                <div class="grid lg-grid-cols-3 gap-8">
+                    <div class="contact-info-card card">
+                        <div class="contact-item">
+                            <div class="contact-icon-box">
+                                <i data-lucide="phone" class="icon-md"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Call Us</h4>
+                                <a href="tel:+918000225888" class="contact-link">+91 8000225888</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-box">
+                                <i data-lucide="mail" class="icon-md"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Email Us</h4>
+                                <a href="mailto:Support@shreelakshmilogistics.in"
+                                    class="contact-link break-all">Support@shreelakshmilogistics.in</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-box">
+                                <i data-lucide="map-pin" class="icon-md"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold">Visit Us</h4>
+                                <p class="text-secondary">Surat, Gujarat, India</p>
+                            </div>
+                        </div>
+                        <div class="pt-4">
+                            <a href="https://wa.me/918000225888" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-whatsapp w-full">
+                                <i class="fa-brands fa-whatsapp" style="font-size: 25px;"></i> WhatsApp Us
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg-col-span-2">
+                        <form id="merged-form" class="form-card card">
+                            <div class="grid md-grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label>Full Name</label>
+                                    <input type="text" id="full-name" required placeholder="Full Name">
+                                </div>
+                                <div>
+                                    <label>Email Address</label>
+                                    <input type="email" id="email" required placeholder="E-mail Address">
+                                </div>
+                            </div>
+                            <div class="grid md-grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label>Phone Number</label>
+                                    <input type="tel" id="phone" required placeholder="+91 98765 43210">
+                                </div>
+                                <div>
+                                    <label>Select Service</label>
+                                    <select id="service">
+                                        <option>Full Truck Load (FTL)</option>
+                                        <option>Express Delivery</option>
+                                        <option>Safe Warehousing</option>
+                                        <option>Local Distribution</option>
+                                        <option>Customized Logistics</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="grid md-grid-cols-2 gap-6 mb-6">
+                                <div>
+                                    <label>Pick up city</label>
+                                    <input type="text" id="pickup" required placeholder="City, State">
+                                </div>
+                                <div>
+                                    <label>Drop city</label>
+                                    <input type="text" id="drop" required placeholder="City, State">
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label>Additional Details</label>
+                                <textarea id="details" rows="4"
+                                    placeholder="Tell us more about your shipment..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full">
+                                Send Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer border-t">
+        <div class="container">
+            <div class="grid md-grid-cols-3 gap-12 mb-12">
+                <div class="footer-brand">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="logo-box">
+                            <img src="assets/logo.png" alt="">
+                        </div>
+                        <h3 class="footer-logo-text" style="font-family: Josefin Sans, sans-serif">Shree Lakshmi Logistics</h3>
+                    </div>
+                    <p class="footer-desc">
+                        Your trusted partner for all logistics and transportation needs in Gujarat and across India. We
+                        deliver excellence with every shipment.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/krishna.ahire.33865" target="_blank" class="social-link">
+                            <i data-lucide="facebook" class="icon-sm"></i>
+                        </a>
+                        <a href="https://www.instagram.com/shreelakshmilogistics.in" target="_blank" class="social-link">
+                            <i data-lucide="instagram" class="icon-sm"></i>
+                        </a>
+                        <a href="mailto:Support@shreelakshmilogistics.in" class="social-link">
+                            <i data-lucide="mail" class="icon-sm"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#services" class="footer-link">Services</a></li>
+                        <li><a href="#fleet" class="footer-link">Fleet</a></li>
+                        <li><a href="#contact" class="footer-link">Get a Quote</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <ul class="footer-contact-list">
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="phone" class="icon-sm text-accent"></i>
+                            <span>+91 8000225888</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="mail" class="icon-sm text-accent"></i>
+                            <span class="break-all">Support@shreelakshmilogistics.in</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i data-lucide="map-pin" class="icon-sm text-accent"></i>
+                            <span>Surat, Gujarat, India</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom border-t">
+                &copy; <span id="year"></span> Shree Lakshmi Logistics. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons (Mobile) -->
+    <div class="floating-btns md-hidden">
+        <a href="https://wa.me/918000225888" target="_blank" rel="noopener noreferrer"
+            class="floating-btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp" style="font-size: 30px"></i>
+        </a>
+        <a href="tel:+918000225888" class="floating-btn btn-primary">
+            <i data-lucide="phone" class="icon-md" ></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
